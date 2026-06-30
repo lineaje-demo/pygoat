@@ -17,7 +17,7 @@ ENV PYTHONUNBUFFERED=1
 # Install dependencies
 RUN python -m pip install --no-cache-dir pip==22.0.4
 COPY requirements.txt requirements.txt
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir urllib3==1.26.20+lineaje.1 && pip install --no-cache-dir -r requirements.txt
 
 
 # copy project
